@@ -58,4 +58,4 @@ rules中增加配置按需引入antd组件：
           }
 ```
 
-_注意：安装响应的插件包：npm i less less-loader babel-plugin-import --dev  或者 yarn add less less-loader babel-plugin-import --dev_
+_注意：安装相应的插件包：npm i less less-loader babel-plugin-import --dev  或者 yarn add less less-loader babel-plugin-import --dev_
